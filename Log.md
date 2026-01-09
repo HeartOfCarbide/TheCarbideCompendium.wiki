@@ -19,3 +19,5 @@ Used VSCode to write my code, and then tried to update the GitHub files via VS C
 Now I am figuring out how this Wiki Thing Words. Theoretically, it says I can log my progress here, so I moved these notes from the README.
 
 Figured out how to use VSCode extensions to open a Repo directly without having to clone it to my computer. Also updated Git user name and email so commits/pushes should be under this personal account's name.
+
+Updated README now that I moved the Log here. Learned about creating separate HTML files for different pages, so started that and also created a template for new HTML files (i think this is called a boilerplate). Will probably rename template.html to boilerplate.html since that sounds cooler.
