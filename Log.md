@@ -1,6 +1,8 @@
 Progress and Thoughts as I build this website. Goodness, I am struggling haha.
 
--
+
+***
+
 
 ## Jan. 7th, 2026 (W):
 Got on GitHub and created my first Repo in my personal account for this website. Watched a lot of videos, opened VS code, eventually figured out I need to design my site and what information it will hold before I can code things so I broke out the iPad and did that. Updated planning gDoc for this site.
